@@ -7,7 +7,8 @@ Personal project using R and public CDC data to examine current kindergarten MMR
 
 ## Motivation
 
-The USA recently lost is Measles eradication status as of November 17 2026, reported by the Pan-American Health Organization (PAHO). This has thought to be due to several social factors including lack of trust in science beginning in 2020 (Perlis RH, Ognyanova K, Uslu A, et al., 2024). I have always been interested in the medical-anthropological study of vaccine hesitancy factors to develop better evidence-based approaches that systematically increase education and voluntary uptake of vaccines across diverse populations. I am extremely passionate about developing focused solutions for specific population gaps in reducing disease rates by breaking down barriers to vaccine market access and improving global healthcare equity.  
+The USA recently lost is Measles eradication status as of November 17 2026, reported by the Pan-American Health Organization (PAHO). This has thought to be due to several social factors including lack of trust in science beginning in 2020 (Perlis RH, Ognyanova K, Uslu A, et al., 2024). I have always been interested in the medical-anthropological study of vaccine hesitancy factors to develop better evidence-based approaches that systematically increase education and voluntary uptake of vaccines across diverse populations. I am extremely passionate about developing focused solutions for specific population gaps in reducing disease rates by breaking down barriers to vaccine market access and improving global healthcare equity. I hope my report can help evaluate how existing resources can be better distributed, their success measured and outcomes accurately reported on a sub-national population-specific scale. 
+
 
 ## Research Question
 
