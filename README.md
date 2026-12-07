@@ -3,7 +3,7 @@ R Analysis of CDC's 2025-26 Reported US Kindergarten Vaccination Coverage to Ass
 
 # US Kindergarten MMR Coverage Gaps, 2025–26
 
-Personal project using R and public CDC data to examine current kindergarten MMR vaccination coverage and estimate additional documented completions needed to reach a 95% coverage benchmark.
+Personal project using R and public CDC data to examine current 2025-2026 kindergarten MMR vaccination coverage, estimate additional documented completions needed to reach a 95% immunization benchmark and conclude an economic evaluation of break-even cases for re-instating a nation-wide MMR immunization requirement for kindergarten enrolment. 
 
 ## Motivation
 
@@ -13,8 +13,8 @@ The USA recently lost is Measles eradication status as of November 17 2026, repo
 ## Research Questions
 
 1) Identifying State Coverage Gaps -  How many additional documented MMR completions would be needed for each USA state to reach at least 95% coverage?
-2) Conditional Demand Estimates - How many dose-demand scenarios can we test to better understand completed vaccinations (MMR is 2-dose) and wastage assumptions.
-3) Calculating Economic Break-Even Cases - Identifying the number of completed MMR vaccinations needed to offset the additional costs of rejuvenating the MMR vaccination requirement for USA Kindergarten enrolment. 
+2) Conditional Demand Estimates - How many dose-demand scenarios can we test to better understand completed vaccinations (MMR is 2-dose) and wastage assumptions?
+3) Calculating Economic Break-Even Cases - Identifying the number of completed MMR vaccinations needed to offset the additional costs of restarting a MMR vaccination requirement for USA Kindergarten enrolment. 
 
 ## Main Findings
 
