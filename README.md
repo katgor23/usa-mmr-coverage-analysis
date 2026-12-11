@@ -16,7 +16,7 @@ The USA recently lost is Measles eradication status as of November 17 2026, repo
 2) Conditional Demand Estimates - How many dose-demand scenarios can we test to better understand completed vaccinations (MMR is 2-dose) and wastage assumptions?
 3) Calculating Economic Break-Even Cases - Identifying the number of completed MMR vaccinations needed to offset the additional costs of restarting a MMR vaccination requirement for USA Kindergarten enrolment. 
 
-## Main Findings
+## Current Findings
 
 - Approximately 111,512 additional documented completions across 48 states and Washington, DC.
 - Florida, Ohio, Georgia, Texas, and Minnesota account for approximately 37% of the estimated total.
